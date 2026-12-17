@@ -2046,8 +2046,8 @@
             }
             
             // Verificar si ya completó los 3 abonos
-            if (abonosUtilizados.length >= 3) {
-                infoAbono.textContent = '⚠️ Este participante ya completó los 3 abonos';
+            if (abonosUtilizados.length >= 4) {
+                infoAbono.textContent = '⚠️ Este participante ya completó los 4 abonos';
                 infoAbono.style.color = '#e74c3c';
                 mensajeAbono.textContent = '';
                 
@@ -2058,7 +2058,7 @@
             }
             
             // Mostrar información
-            infoAbono.textContent = `Abonos realizados: ${abonosUtilizados.length} de 3`;
+            infoAbono.textContent = `Abonos realizados: ${abonosUtilizados.length} de 4`;
             infoAbono.style.color = '#667eea';
             mensajeAbono.textContent = `✅ Próximo abono disponible: #${proximoAbono}`;
             
