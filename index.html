@@ -2016,6 +2016,7 @@
                 <option value="1">Abono 1</option>
                 <option value="2">Abono 2</option>
                 <option value="3">Abono 3</option>
+                <option value="4">Abono 4</option>
             `;
             infoAbono.textContent = '';
             mensajeAbono.textContent = '';
@@ -2046,7 +2047,7 @@
             
             // Verificar si ya completó los 3 abonos
             if (abonosUtilizados.length >= 3) {
-                infoAbono.textContent = '⚠️ Este participante ya completó los 3 abonos';
+                infoAbono.textContent = '⚠️ Este participante ya completó los 4 abonos';
                 infoAbono.style.color = '#e74c3c';
                 mensajeAbono.textContent = '';
                 
@@ -3053,6 +3054,7 @@
             <option value="1">Abono 1</option>
             <option value="2">Abono 2</option>
             <option value="3">Abono 3</option>
+            <option value="4">Abono 4</option>
         `;
         abonoSelect.disabled = false;
         
